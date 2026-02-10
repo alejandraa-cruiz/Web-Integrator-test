@@ -1,0 +1,67 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.promo {
+  max-width: 600px;
+  width: 95%;
+  margin: 40px auto;
+  border: 1px solid #ccc;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.title {
+  font-size: 20px;
+}
+
+.description {
+  font-size: 16px;
+}
+
+.btn {
+  margin-top: 10px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.panel {
+  margin-top: 15px;
+  display: none;
+}
+
+.panel.active {
+  display: block;
+}
+
+.logo {
+  max-width: 150px;
+  margin-top: 15px;
+}
+
+.mobile-logo {
+  display: none;
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+  .promo {
+    margin: 10px;
+  }
+
+  .title {
+    font-size: 18px;
+  }
+
+  .description {
+    font-size: 14px;
+  }
+
+  .mobile-hide {
+    display: none;
+  }
+
+  .mobile-logo{
+    display: block;
+  }
+}
